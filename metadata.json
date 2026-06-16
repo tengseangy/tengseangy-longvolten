@@ -1,0 +1,6 @@
+{
+  "name": "VOLTEN Cambodia",
+  "description": "វេទិកាបញ្ជាទិញផលិតផលអាហារបំប៉នវ៉ុលថេន (VOLTEN Cambodia) យ៉ាងងាយស្រួល ជាមួយប្រព័ន្ធស្វ័យប្រវត្តិកម្មផ្ញើទៅកាន់តេឡេក្រាម",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
